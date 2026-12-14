@@ -1,0 +1,64 @@
+{
+  "paper": "1803.00022v2",
+  "doi": "10.1051/0004-6361/201732547",
+  "checked": "2026-12-08T08:44:26+00:00",
+  "paper_files": [
+    {
+      "name": "1803.00022v2.pdf",
+      "url": "https://arxiv.org/pdf/1803.00022v2",
+      "sha256": "d0713eaa9e2f58fb80228d0f93e066351d5f02d99f300df07bc06f2870e40609"
+    },
+    {
+      "name": "1803.00022v2-src.tar.gz",
+      "url": "https://arxiv.org/src/1803.00022v2",
+      "sha256": "c904221c22b3991460532caa5bd268b9ca9d6b4ee044a1b4e09b6e49688bdba3"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "Rotmod_LTG.zip",
+      "url": "https://astroweb.case.edu/SPARC/Rotmod_LTG.zip",
+      "sha256": "0a80cc90714828cc28b7dd57923576714d209f2490328c087c4a4ad607faf588"
+    },
+    {
+      "name": "SPARC_Lelli2016c.mrt",
+      "url": "https://astroweb.case.edu/SPARC/SPARC_Lelli2016c.mrt",
+      "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "fd3c7b98b2644ffa2f9ea10741e6947f9d644cd0",
+      "sha256": "0f14b00eeefb77b996184d2ec23cc3bd5f6f7c67f993a6d246a959c3e4b09f04",
+      "date": "2026-12-08T11:39:06+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1.md",
+      "revision": "9cd2027eafc1424975899311871335c9a460b862",
+      "sha256": "c2fffa61c6a9743f2f2e60fb8d0256c969d31bc3fe01048d17c241224acef4be",
+      "date": "2026-12-08T13:00:09+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-2.md",
+      "revision": "480428c170934988bfba3a607673bacdf534834f",
+      "sha256": "a704fec833ccd55882edbc9b95d80cf718e9a5fff49b72a50ee5dcf6ef6c8908",
+      "date": "2026-12-09T22:31:38+01:00"
+    }
+  ],
+  "original_routines": {
+    "file": "sparc_rar.py",
+    "revision": "480428c170934988bfba3a607673bacdf534834f",
+    "sha256": "a8bc63ca783a10fa5b9cc77873527d1819c0ae8b7510fb9253c03a0e0e01231a",
+    "date": "2026-12-09T22:31:38+01:00"
+  },
+  "summary_sources": [
+    {
+      "file": "evidence.jsonl",
+      "revision": "dac1c169e6c51b7b82321e80b8f2cdf5e86938af",
+      "sha256": "501973f5390cd1df9cbacb64cb91429ca1716f59302be3c0c8179399c7b5fc14",
+      "date": "2026-12-12T17:37:32+01:00"
+    }
+  ],
+  "values_sha256": "39e64e28cad628cf929e69324462e05f3a735892ade740a954f74a0d33845a16"
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1803.00022v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1803-00022
+references:
+  - type: article
+    title: "Fitting the radial acceleration relation to individual SPARC galaxies"
+    authors:
+      - name: "P. Li"
+      - name: "F. Lelli"
+      - name: "S. S. McGaugh"
+      - name: "J. M. Schombert"
+    doi: 10.1051/0004-6361/201732547
+    url: https://arxiv.org/abs/1803.00022v2
